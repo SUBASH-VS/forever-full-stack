@@ -87,7 +87,9 @@ const Navbar = () => {
           <NavLink onClick={() => setVisible(false)} className='py-2 pl-6 border' to={'/collection'}>Collection</NavLink>
           <NavLink onClick={() => setVisible(false)} className='py-2 pl-6 border' to={'/contact'}>Contact</NavLink>
           <NavLink onClick={() => setVisible(false)} className='py-2 pl-6 border' to={'/about'}>About</NavLink>
-
+          <button onClick={() => { setVisible(false); window.location.href = adminUrl; }} className='py-2 pl-6 border text-left hover:bg-gray-100'>
+            Admin Panel
+          </button>
         </div>
       </div>
 
